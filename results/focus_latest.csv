@@ -1,21 +1,12 @@
 ﻿Result,Reason,Score,Title,Company,Location,Workplace,Site,Date posted,Job link
-MAYBE list,FOCUS Red Hat: score 2 below 4,6,Account Manager - Public Sector (Saudi national),Red Hat,"Riyadh, Riyadh, Saudi Arabia",Onsite,linkedin,2026-12-03,https://www.linkedin.com/jobs/view/4487677961
-MAYBE list,FOCUS Red Hat: missing role keyword,6,"Principal Specialist Solution Architect, App Platform",Red Hat,"Illinois, USA",Remote,linkedin,2026-11-22,https://www.linkedin.com/jobs/view/4493181823
+MAYBE list,FOCUS Red Hat: score 2 below 4,6,Account Manager - Public Sector (Saudi national),Red Hat,"Riyadh, Riyadh, Saudi Arabia",Remote,linkedin,2026-12-03,https://www.linkedin.com/jobs/view/4487677961
 MAYBE list,FOCUS Red Hat: missing role keyword,6,"Senior Specialist Solution Architect, Application Platform",Red Hat,"VA, USA",Remote,indeed,2026-12-05,https://www.indeed.com/viewjob?jk=16ee6319440396c6
 MAYBE list,FOCUS Red Hat: missing role keyword,6,Principal Specialist Solution Architect - App Platform,Red Hat,"TX, USA",Remote,indeed,2026-11-22,https://www.indeed.com/viewjob?jk=1f6668e1c2806ea6
-MAYBE list,FOCUS Red Hat: missing role keyword,5,Senior Specialist Solution Architect,Red Hat,"Illinois, USA",Remote,linkedin,2026-12-02,https://www.linkedin.com/jobs/view/4495181399
-MAYBE list,FOCUS Red Hat: score 2 below 4,5,"Senior Manager, Sales_Regional",Red Hat,"Tysons Corner, VA, USA",Onsite,linkedin,2026-11-29,https://www.linkedin.com/jobs/view/4495602625
-MAYBE list,FOCUS Red Hat: score 2 below 4,5,"Director, Sales_AT&T",Red Hat,"Atlanta, GA, USA",Onsite,linkedin,2026-11-24,https://www.linkedin.com/jobs/view/4494392461
 MAYBE list,FOCUS Red Hat: missing role keyword,5,Senior Specialist Solution Architect,Red Hat,"GA, USA",Remote,indeed,2026-12-02,https://www.indeed.com/viewjob?jk=0e05186b847baf14
 MAYBE list,FOCUS Red Hat: missing role keyword,5,Senior Deal Management Analyst,Red Hat,"NC, USA",Remote,indeed,2026-12-02,https://www.indeed.com/viewjob?jk=0c6ec23309a76bee
 MAYBE list,FOCUS Red Hat: score 2 below 4,5,"Senior Manager, Sales_Regional",Red Hat,"Tysons Corner, VA, USA",Remote,indeed,2026-11-29,https://www.indeed.com/viewjob?jk=2fd060a4676096c2
 MAYBE list,FOCUS Red Hat: score 2 below 4,5,"Director, Sales_AT&T",Red Hat,"TX, USA",Remote,indeed,2026-11-25,https://www.indeed.com/viewjob?jk=f967ff819162c01e
 MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Specialist 2,Red Hat,"Tysons Corner, VA, USA",Remote,indeed,2026-11-25,https://www.indeed.com/viewjob?jk=ae5e489f250a18cd
 STRONG MATCH list,,8,Senior Specialist Solution Architect - OpenShift,Red Hat,"TX, USA",Remote,indeed,2026-11-22,https://www.indeed.com/viewjob?jk=abd71ed852212675
-dropped,"focus company, but dropped on purpose: sales",8,OpenShift Sales Specialist – Carolinas Region,Red Hat,"Raleigh, NC, USA",Onsite,linkedin,2026-12-04,https://www.linkedin.com/jobs/view/4463829307
-dropped,"focus company, but dropped on purpose: software engineer",8,Senior Software Engineer - OpenShift Virtualization Windows Guests,Red Hat,"Raleigh, NC, USA",Onsite,linkedin,2026-12-01,https://www.linkedin.com/jobs/view/4496622831
-dropped,"focus company, but dropped on purpose: sales",5,Sales Account Manager 3,Red Hat,"New Jersey, USA",Remote,linkedin,2026-12-05,https://www.linkedin.com/jobs/view/4498885761
-dropped,"focus company, but dropped on purpose: software engineer",5,Software Engineer,Red Hat,"Lowell, MA, USA",Remote,linkedin,2026-12-01,https://www.linkedin.com/jobs/view/4487928228
-dropped,"focus company, but dropped on purpose: software engineer",5,Senior Software Engineer,Red Hat,"Lowell, MA, USA",Onsite,linkedin,2026-12-01,https://www.linkedin.com/jobs/view/4487938014
-dropped,"focus company, but dropped on purpose: software engineer",5,Senior Software Engineer,Red Hat,"Raleigh, NC, USA",Remote,linkedin,2026-12-01,https://www.linkedin.com/jobs/view/4487921840
+dropped,"focus company, but dropped on purpose: sales",5,Sales Account Manager 3,Red Hat,"CT, USA",Remote,indeed,2026-12-05,https://www.indeed.com/viewjob?jk=2443199163478241
 dropped,"focus company, but dropped on purpose: sales",5,Sales Account Manager,Red Hat,"CA, USA",Remote,indeed,2026-12-02,https://www.indeed.com/viewjob?jk=17bb079840931f7d
