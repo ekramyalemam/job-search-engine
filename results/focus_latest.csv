@@ -1,19 +1,14 @@
 ﻿Result,Reason,Score,Title,Company,Location,Workplace,Site,Date posted,Job link
-MAYBE list,FOCUS Red Hat: score 2 below 4,6,Account Manager - Public Sector (Saudi national),Red Hat,"Riyadh, Riyadh, Saudi Arabia",Onsite,linkedin,2026-12-03,https://www.linkedin.com/jobs/view/4487677961
 MAYBE list,FOCUS Red Hat: missing role keyword,6,Managing Architect,Red Hat,"ON, Canada",Remote,indeed,2026-12-10,https://ca.indeed.com/viewjob?jk=006bc0ef31e47d33
 MAYBE list,FOCUS Red Hat: score 3 below 4,6,"Project Manager- Technical, Active Top Secret SCI w/ Full Scope Poly Required",Red Hat,"MD, USA",Remote,indeed,2026-12-08,https://www.indeed.com/viewjob?jk=264bf18722f8bc9f
 MAYBE list,FOCUS Red Hat: missing role keyword,6,"Senior Specialist Solution Architect, Application Platform",Red Hat,"VA, USA",Remote,indeed,2026-12-05,https://www.indeed.com/viewjob?jk=16ee6319440396c6
-MAYBE list,FOCUS Red Hat: score 3 below 4,6,"Project Manager- Technical, Active Top Secret SCI w/ Full Scope Poly Required",Red Hat,"District of Columbia, USA",Remote,linkedin,2026-12-07,https://www.linkedin.com/jobs/view/4498655326
-MAYBE list,FOCUS Red Hat: score 3 below 4,6,"Project Manager- Technical, Active Top Secret SCI w/ Full Scope Poly Required",Red Hat,"Maryland, USA",Onsite,linkedin,2026-12-07,https://www.linkedin.com/jobs/view/4498662146
+MAYBE list,FOCUS Red Hat: score 2 below 4,5,Lead Comcast Account Manger,Red Hat,"PA, USA",Remote,indeed,2026-12-11,https://www.indeed.com/viewjob?jk=4a106e20fc8f660c
+MAYBE list,FOCUS Red Hat: score 2 below 4,5,Senior Engineering Partner Manager,Red Hat,"Remote, USA",Remote,indeed,2026-12-10,https://www.indeed.com/viewjob?jk=51786c27222357aa
 MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"NY, USA",Remote,indeed,2026-12-10,https://www.indeed.com/viewjob?jk=2c2b869eb2e597a8
 MAYBE list,FOCUS Red Hat: score 2 below 4,5,"Director, Sales_Regional",Red Hat,"MA, USA",Remote,indeed,2026-12-07,https://www.indeed.com/viewjob?jk=746e66fff58442a6
 MAYBE list,FOCUS Red Hat: missing role keyword,5,Senior Specialist Solution Architect,Red Hat,"GA, USA",Remote,indeed,2026-12-02,https://www.indeed.com/viewjob?jk=0e05186b847baf14
 MAYBE list,FOCUS Red Hat: score 2 below 4,5,"Senior Manager, Sales_Regional",Red Hat,"Tysons Corner, VA, USA",Remote,indeed,2026-11-29,https://www.indeed.com/viewjob?jk=2fd060a4676096c2
-MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"New York, USA",Onsite,linkedin,2026-12-09,https://www.linkedin.com/jobs/view/4499633054
-MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"Virginia, USA",Onsite,linkedin,2026-12-09,https://www.linkedin.com/jobs/view/4499612859
-STRONG MATCH list,,8,GTM Senior Architect - OpenShift & AI,Red Hat,United Arab Emirates,Onsite,linkedin,2026-12-08,https://www.linkedin.com/jobs/view/4497429186
 STRONG MATCH list,,8,Security Technical Account Manager,Red Hat,"MD, USA",Remote,indeed,2026-12-08,https://www.indeed.com/viewjob?jk=319b0da77603c39d
 STRONG MATCH list,,8,"Senior Consultant, OpenShift Infrastructure, TS/SCI Clearance Required",Red Hat,"TX, USA",Remote,indeed,2026-12-08,https://www.indeed.com/viewjob?jk=56be34f026f74ceb
-STRONG MATCH list,,8,Security Technical Account Manager,Red Hat,"Maryland, USA",Remote,linkedin,2026-12-07,https://www.linkedin.com/jobs/view/4498641858
 dropped,"focus company, but dropped on purpose: sales",5,Sales Account Manager 3,Red Hat,"CT, USA",Remote,indeed,2026-12-05,https://www.indeed.com/viewjob?jk=2443199163478241
 dropped,"focus company, but dropped on purpose: sales",5,Sales Account Manager,Red Hat,"CA, USA",Remote,indeed,2026-12-02,https://www.indeed.com/viewjob?jk=17bb079840931f7d
