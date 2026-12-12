@@ -1,121 +1,148 @@
-RUN SUMMARY 2026-12-11
+RUN SUMMARY 2026-12-12
 
 SITES
-linkedin: 0 jobs from 0/4 searches (skipped)
-indeed: 2205 jobs from 141/162 searches (used)
-bayt: 207 jobs from 27/162 searches (used)
+linkedin: 1641 jobs from 96/162 searches (used)
+indeed: 2194 jobs from 140/162 searches (used)
+bayt: 0 jobs from 0/4 searches (skipped)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 FILTERS
-Total after removing duplicates: 1632
-Dropped for missing role keyword: 310
-Dropped for seniority: 130
-Dropped for employment type: 18
-Dropped as engineer/specialist (not a manager): 12
-Dropped for exclude words: 217
-Rescued to MAYBE (exclude word but tech title): 16
-Dropped, score 0 (no evidence): 350
-Moved to MAYBE list (score 1-3): 431
-Strong matches before merging repeats: 162
-Merged repeated jobs: 4
-Final strong matches: 158
-Final maybe list: 416
-  Priority companies: 19
-  Industry verified: 107
-  Score 5 or more: 140
+Total after removing duplicates: 2446
+Dropped for missing role keyword: 300
+Dropped for seniority: 128
+Dropped for employment type: 40
+Dropped as engineer/specialist (not a manager): 26
+Dropped for exclude words: 256
+Rescued to MAYBE (exclude word but tech title): 24
+Dropped, score 0 (no evidence): 530
+Moved to MAYBE list (score 1-3): 826
+Strong matches before merging repeats: 327
+Merged repeated jobs: 33
+Final strong matches: 294
+Final maybe list: 729
+  Priority companies: 39
+  Industry verified: 180
+  Score 5 or more: 240
 
-REGIONS (strong matches): USA 83, Canada 54, UAE 14, KSA 5, Qatar 2
-SCORES: 10:5, 9:10, 8:4, 7:20, 6:61, 5:40, 4:18
+REGIONS (strong matches): USA 151, Canada 99, UAE 20, KSA 16, Qatar 5, Other 3
+SCORES: 10:8, 9:14, 8:16, 7:29, 6:95, 5:78, 4:54
 
 TOP 15 (score | title | workplace | company | location)
-10 | Customer Success Executive | Onsite | Telus | Toronto, ON, Canada
-10 | Bilingual Senior Customer Success Manag… | Remote | Telus | Montréal, QC, Canada
+10 | Customer Operations Manager | Onsite | Nokia | Kanata, Ontario, Ca…
+10 | Operations Manager, Distributed Cloud —… | Onsite | Oracle | Dubai, Dubai, Unite…
+10 | Data Center Project Manager - UAE Natio… | Onsite | Amazon Web Services… | Abu Dhabi, Abu Dhab…
+10 | Gestionnaire, Opérations de centres de … | Onsite | Amazon Web Services… | Pointe-Claire, Queb…
 10 | Senior Technical Customer Success Manag… | Remote | Dell Technologies | Dubai, DU, United A…
 10 | Customer Success Manager | Remote | ServiceNow | Montréal, QC, Canada
+10 | Public Cloud Operations Lead | Onsite | Rogers Communicatio… | Brampton, Ontario, …
 10 | Data Center Project Manager | Onsite | Microsoft | Toronto, ON, Canada
-9 | Data Center Program Manager | Onsite | Microsoft | Fayetteville, GA, U…
+9 | Technical Solutions Development Manager… | Onsite | Google | Waterloo, Ontario, …
 9 | Network Implementation Program Manager | Onsite | AT&T | Dallas, TX, USA
-9 | Technical Program Manager III, Data Cen… | Onsite | Google | New York, NY, USA
-9 | Data Center Build Program Manager | Onsite | Microsoft | Fayetteville, GA, U…
-9 | Head of Networks Operations T-Mobile | Onsite | Ericsson | Bellevue, WA, USA
-9 | Sr. Principal Network Project Managemen… | Onsite | AT&T | Dallas, TX, USA
-9 | Delivery Engineering Strategy and Opera… | Onsite | Google | Chicago, IL, USA
-9 | Major Incident Manager | Hybrid | Verizon | Cary, NC, USA
-9 | Crisis and Resilience Regional Manager,… | Onsite | Google | Dubai, DU, United A…
-9 | Service Delivery Manager-STR/ENT | Onsite | T-Mobile | Atlanta, GA, USA
+9 | Data Center Program Manager | Onsite | Microsoft | Atlanta, GA, USA | …
+9 | Technical Program Manager III, Data Cen… | Onsite | Google | San Francisco, CA, …
+9 | Sr. Technical Account Manager, Enterpri… | Onsite | Amazon Web Services… | Riyadh, Riyadh, Sau…
+9 | Data Center Security Manager (Saudi Nat… | Onsite | Amazon Web Services… | Riyadh, Riyadh, Sau…
+9 | Manager, Technical Program Management F… | Onsite | Amazon Web Services… | Atlanta, GA, USA
 
 LOWEST 8 STRONG MATCHES
-4 | Customer Success Manager | Remote | 8x8 | No match in text
-4 | Customer Success Manager, Harness Advis… | Remote | Harness | No match in text
-4 | Customer Success Manager (AI) | Remote | Litify | No match in text
-4 | Director, Customer Success | Onsite | St George Trucking … | No match in text
-4 | Service Delivery Director | Onsite | HCLTech | No match in text
-4 | Director of Guest Service Operations | Onsite | MOUNTAIN LODGE RENT… | No match in text
+4 | Director, EIS Operations and Service De… | Onsite | San Jacinto College | Unverified
+4 | EverHealth -Strategic Customer Success … | Remote | EverCommerce | No match in text
+4 | Customer Success Manager | Onsite | Equifax | Unverified
 4 | Sr. Customer Success Manager - Upmarket | Remote | 6sense | No match in text
 4 | Customer Success Manager – Client Growt… | Remote | RSI Security | No match in text
+4 | IT Director, Infrastructure & Operations | Onsite | Dal-Tile LLC | Unverified
+4 | Incident Management Director | Onsite | The Depository Trus… | Unverified
+4 | Senior Service Delivery Manager | Onsite | Nscale | Unverified
 
 TOP 10 MAYBE (score | title | workplace | company | why)
+9 | Technology Leader, AWS Global Sales | Onsite | Amazon Web Services… | exclude word 'sales' but title has a tech word
+8 | Area Leader, Google Cloud Logistics | Onsite | Google | exclude word 'logistics' but title has a tech word
+7 | Sr Engagement Manager, Public Sector Pr… | Onsite | Amazon Web Services… | score 3 below 4
+7 | Bilingual Senior Program Manager - Nurs… | Onsite | TELUS | score 3 below 4
+7 | Assistant Manager - Assets Infrastructu… | Onsite | Qiddiya | القدية | exclude word 'assistant' but title has a tech word
+7 | Finance and Accounting Managed Services… | Hybrid | PwC Canada | exclude word 'finance' but title has a tech word
+7 | Bilingual Senior Project Manager | Onsite | TELUS | score 3 below 4
+7 | Senior Engagement Manager, Professional… | Onsite | Amazon Web Services… | score 3 below 4
 7 | Sr Technical Project Manager (Unit 42 C… | Remote | Palo Alto Networks | score 3 below 4
-7 | Assistant Manager, Security Operations … | Onsite | Commercial Bank of … | exclude word 'assistant' but title has a tech word
-7 | Lease Delivery Program Manager | Onsite | Microsoft | score 3 below 4
-7 | Program Director | Remote | ServiceNow | score 3 below 4
-7 | Senior Account Executive, Public Sector… | Onsite | Amazon Web Services | score 3 below 4
-7 | Customer Project Manager | Onsite | Cisco | score 3 below 4
-6 | Sr Manager, Membership Operations | Onsite | Comcast (CC) of Wil… | score 3 below 4
-6 | Services Relationship Manager | Onsite | Fortinet | score 2 below 4
-6 | Global Account Director, Commercial - C… | Onsite | DSV | exclude word 'construction' but title has a tech word
-6 | Managing Architect | Remote | Red Hat | FOCUS Red Hat: missing role keyword
+7 | Gestionnaire de Mandats | Engagement Ma… | Onsite | Amazon Web Services… | score 3 below 4
 
-FOCUS COMPANIES (Red Hat): 13 jobs found, every one is listed in results/focus_latest.csv
+FOCUS COMPANIES (Red Hat): 55 jobs found, every one is listed in results/focus_latest.csv
 MAYBE list | Managing Architect | Red Hat | ON, Canada | FOCUS Red Hat: missing role keyword
+MAYBE list | Account Manager - Public Sector (Saudi natio… | Red Hat | Riyadh, Riyadh, Saudi… | FOCUS Red Hat: score 2 below 4
+MAYBE list | Project Manager- Technical, Active Top Secre… | Red Hat | District of Columbia,… | FOCUS Red Hat: score 3 below 4
+MAYBE list | Senior Specialist Solution Architect, Applic… | Red Hat | Virginia, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Consultant, Platform (RHEL/IdM), Top … | Red Hat | Maryland, USA | FOCUS Red Hat: missing role keyword
 MAYBE list | Project Manager- Technical, Active Top Secre… | Red Hat | MD, USA | FOCUS Red Hat: score 3 below 4
 MAYBE list | Senior Specialist Solution Architect, Applic… | Red Hat | VA, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Consulting Services Account Specialist 3 | Red Hat | New York, USA | FOCUS Red Hat: no seniority word in tit…
+MAYBE list | Consulting Services Account Specialist 3 | Red Hat | Massachusetts, USA | FOCUS Red Hat: no seniority word in tit…
+MAYBE list | Consulting Services Account Specialist 3 | Red Hat | Virginia, USA | FOCUS Red Hat: no seniority word in tit…
+MAYBE list | Director, Sales_Regional | Red Hat | New York, USA | FOCUS Red Hat: score 2 below 4
+MAYBE list | Director, Sales_Regional | Red Hat | Massachusetts, USA | FOCUS Red Hat: score 2 below 4
+MAYBE list | Principal Product Manager - Technical | Red Hat | Raleigh, NC, USA | FOCUS Red Hat: score 2 below 4
+MAYBE list | Principal Product Manager - Technical | Red Hat | Lowell, MA, USA | FOCUS Red Hat: score 2 below 4
+MAYBE list | Principal Product Manager - Technical | Red Hat | Boston, MA, USA | FOCUS Red Hat: score 2 below 4
+MAYBE list | Senior Specialist Solution Architect | Red Hat | Illinois, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Specialist Solution Architect | Red Hat | Tennessee, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Specialist Solution Architect | Red Hat | South Carolina, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Specialist Solution Architect | Red Hat | Georgia, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Specialist Solution Architect | Red Hat | North Carolina, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Specialist Solution Architect | Red Hat | Florida, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Specialist Solution Architect | Red Hat | Texas, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Senior Manager, Sales_Regional | Red Hat | Tysons Corner, VA, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Lead Comcast Account Manger | Red Hat | PA, USA | FOCUS Red Hat: score 2 below 4
-MAYBE list | Senior Engineering Partner Manager | Red Hat | Remote, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Consulting Services Account Specialist 3 | Red Hat | NY, USA | FOCUS Red Hat: no seniority word in tit…
+MAYBE list | Senior Engineering Partner Manager | Red Hat | Remote, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Director, Sales_Regional | Red Hat | MA, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Senior Specialist Solution Architect | Red Hat | GA, USA | FOCUS Red Hat: missing role keyword
 MAYBE list | Senior Manager, Sales_Regional | Red Hat | Tysons Corner, VA, USA | FOCUS Red Hat: score 2 below 4
-STRONG MATCH list | Security Technical Account Manager | Red Hat | MD, USA | 
-STRONG MATCH list | Senior Consultant, OpenShift Infrastructure,… | Red Hat | TX, USA | 
-dropped | Sales Account Manager 3 | Red Hat | CT, USA | focus company, but dropped on purpose: …
-dropped | Sales Account Manager | Red Hat | CA, USA | focus company, but dropped on purpose: …
+STRONG MATCH list | GTM Senior Architect - OpenShift & AI | Red Hat | United Arab Emirates | 
+STRONG MATCH list | Technical Account Manager - OpenShift | Red Hat | Minnesota, USA | 
+STRONG MATCH list | Technical Account Manager - OpenShift | Red Hat | Missouri, USA | 
+STRONG MATCH list | Technical Account Manager - OpenShift | Red Hat | Nebraska, USA | 
+STRONG MATCH list | Technical Account Manager - OpenShift | Red Hat | Kansas, USA | 
+STRONG MATCH list | Technical Account Manager - OpenShift | Red Hat | Texas, USA | 
+STRONG MATCH list | Telco Infrastructure Architect - Cloud/Autom… | Red Hat | Colorado, USA | 
+STRONG MATCH list | Security Technical Account Manager | Red Hat | Maryland, USA | 
+STRONG MATCH list | Architect, OpenShift - Active Top Secret Cle… | Red Hat | District of Columbia,… | 
+STRONG MATCH list | Senior Consultant, OpenShift AI, Top Secret … | Red Hat | Maryland, USA | 
+STRONG MATCH list | Architect, OpenShift Virtualization - Active… | Red Hat | District of Columbia,… | 
 
 DROPPED SAMPLES (to check nothing good is lost)
-- missing role: 310 total; examples:
-    Telco Software Architect | Onsite | Capgemini Engineeri… | missing role keyword
-    Senior Video Editor & Motion Graphics A… | Onsite | Socialite Marketing… | missing role keyword
-    Pharmacist | Onsite | NMC Health plc | missing role keyword
-    IT Technical Advisor II | Onsite | BrokerLink | missing role keyword
-    Quality Assurance Supervisor | Onsite | Goodwill Industries… | missing role keyword
-    PMC Rigging & Lifting Specialist | Onsite | EHIF | missing role keyword
-- seniority: 130 total; examples:
-    AVP, Technology, Financial Operations | Onsite | TD | no seniority word i…
-    Service Dispatcher, Electronic Security… | Onsite | SMS Security (BT Ha… | no seniority word i…
-    Cloud Resilience Architect | Remote | Commvault | no seniority word i…
-    Sales Manager_Vietnam Health | Onsite | dmg events | no seniority word i…
-    Coordinator, Housekeeping Services | Onsite | Fraser Health | no seniority word i…
-    Cube Truck Delivery Driver | Onsite | H&S Building Suppli… | no seniority word i…
-- engineer/specialist: 12 total; examples:
-    Senior Site Reliability Engineer (AWS D… | Onsite | DICETEK LLC | engineer/specialist…
-    Senior Field Service Engineer - GIS Spe… | Remote | Hitachi Energy | engineer/specialist…
-    Lead Flow Assurance Engineer | Onsite | Wood | engineer/specialist…
-    Lead Specialist - Account Services | Hybrid | Verizon | engineer/specialist…
-    Senior NOC Engineer | Onsite | AECOM | engineer/specialist…
+- missing role: 300 total; examples:
+    DML Order Management Expert (Spare Part… | Onsite | Omterra | missing role keyword
+    AVP - Sales | Grid Realty | Onsite | Grid Realty | missing role keyword
+    Supervisor | Remote | Nova Scotia Health … | missing role keyword
+    Sales Representative- Dairy Product | Onsite | ROYAL SANABEL FACTO… | missing role keyword
+    LMS Administrator | Onsite | Ericsson | missing role keyword
+    Administrator (Temporary Full-Time) - C… | Onsite | Health PEI | missing role keyword
+- seniority: 128 total; examples:
+    Supervisor, Application Delivery - Life… | Remote | Wawanesa Insurance | no seniority word i…
+    Production Operations Supervisor | Onsite | San Joaquin Figs, I… | no seniority word i…
+    Rail Maintenance Specialist / Field Ser… | Remote | Global Rail Group G… | no seniority word i…
+    Project Coordinator/ Project Control Sp… | Onsite | GovCIO | no seniority word i…
+    Registered Nurse - On-Call Day/NOC shif… | Onsite | Compass Health | no seniority word i…
+    Network Engineer | Remote | Vailexa | no seniority word i…
+- engineer/specialist: 26 total; examples:
     Middle East Accounting Senior Specialis… | Onsite | Boston Consulting G… | engineer/specialist…
-- exclude word: 217 total; examples:
-    Marketing Events & Activation Executive | Onsite | Almana Group | exclude word: marke…
-    PMC Senior Construction Manager | Onsite | Wood | exclude word: const…
-    Gestionnaire de Support Programme, Serv… | Hybrid | Airbus | exclude word: custo…
-    Sr. Director, HR Technology and AI Enab… | Remote | PointClickCare | exclude word: hr
-    Commercial Procurement Manager (UAE Nat… | Onsite | du | exclude word: procu…
-    Head - Procurement - Charter Schools | Onsite | Aldar Academies | exclude word: procu…
-- score 0: 350 total; examples:
-    Night Manager | Onsite | Marriott Internatio… | score 0: no role or…
-    Account Manager, Mid-Market (Bilingual … | Remote | Rippling | score 0: no role or…
-    Vice President, Compliance Consulting | Onsite | Kroll | score 0: no role or…
-    Head of Partner & Customer Onboarding -… | Hybrid | DLL Group | score 0: no role or…
-    Account Manager | Hybrid | Mentimeter | score 0: no role or…
-    Manager - Strategic Advisory Services | Remote | GE HealthCare | score 0: no role or…
+    Lead Site Reliability Engineer,AWS Data… | Onsite | TAT IT Technolgies | engineer/specialist…
+    Lead Scientist (Aquaculture) | Onsite | WorldFish | engineer/specialist…
+    Senior NOC Engineer | Onsite | AECOM | engineer/specialist…
+    Lead Services Customer Operations Speci… | Onsite | GE Vernova | engineer/specialist…
+    Senior Customer Success Engineer - NGFW | Remote | Palo Alto Networks | engineer/specialist…
+- exclude word: 256 total; examples:
+    Sr. Sales Manager New Apparatus (Saudi … | Onsite | Ebara Elliott Energy | exclude word: sales
+    Assistant Restaurant Manager | Onsite | บริษัท ไมเนอร์ อินเ… | exclude word: assis…
+    Manager, Sales | Remote | Egnyte | exclude word: sales
+    مدير قسم الجملة | Wholesale Sales Manag… | Onsite | surratiperfumes | exclude word: sales
+    Partner Sales Manager | Hybrid | Study Group | exclude word: sales
+    Regional Sales Director - Turbomachiner… | Remote | Ebara Elliott Energy | exclude word: sales
+- score 0: 530 total; examples:
+    Regional Continuous Improvement Manager | Onsite | Alfa Laval | score 0: no role or…
+    Executive Housekeeper | Onsite | Relais & Châteaux | score 0: no role or…
+    Team Lead, Technical Services | Onsite | Johnston Group Inc. | score 0: no role or…
+    Central Region Manager - Customer Care … | Onsite | General Motors | score 0: no role or…
+    Head Of Laboratory Department | Onsite | Al-Sobh Hospital مس… | score 0: no role or…
+    Client Technology Manager | Onsite | Atlas Technica | score 0: no role or…
