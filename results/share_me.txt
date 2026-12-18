@@ -1,135 +1,135 @@
-RUN SUMMARY 2026-12-17
+RUN SUMMARY 2026-12-18
 
 SITES
-linkedin: 1667 jobs from 105/162 searches (used)
-indeed: 2089 jobs from 137/162 searches (used)
-bayt: 0 jobs from 0/4 searches (skipped)
+linkedin: 1709 jobs from 99/162 searches (used)
+indeed: 2054 jobs from 139/162 searches (used)
+bayt: 340 jobs from 42/162 searches (used)
 google: 0 jobs from 0/4 searches (skipped)
 glassdoor: 0 jobs from 0/4 searches (skipped)
 zip_recruiter: 0 jobs from 0/4 searches (skipped)
 
 FILTERS
-Total after removing duplicates: 2375
-Dropped for missing role keyword: 338
-Dropped for seniority: 95
-Dropped for employment type: 26
-Dropped as engineer/specialist (not a manager): 20
-Dropped for exclude words: 285
-Rescued to MAYBE (exclude word but tech title): 17
-Dropped, score 0 (no evidence): 579
-Moved to MAYBE list (score 1-3): 752
-Strong matches before merging repeats: 275
-Merged repeated jobs: 21
-Final strong matches: 254
-Final maybe list: 696
-  Priority companies: 23
-  Industry verified: 137
-  Score 5 or more: 183
+Total after removing duplicates: 2675
+Dropped for missing role keyword: 364
+Dropped for seniority: 129
+Dropped for employment type: 28
+Dropped as engineer/specialist (not a manager): 26
+Dropped for exclude words: 326
+Rescued to MAYBE (exclude word but tech title): 25
+Dropped, score 0 (no evidence): 617
+Moved to MAYBE list (score 1-3): 849
+Strong matches before merging repeats: 330
+Merged repeated jobs: 33
+Final strong matches: 297
+Final maybe list: 785
+  Priority companies: 27
+  Industry verified: 176
+  Score 5 or more: 226
 
-REGIONS (strong matches): USA 146, Canada 73, UAE 16, KSA 11, Other 5, Qatar 3
-SCORES: 10:5, 9:14, 8:4, 7:21, 6:75, 5:64, 4:71
+REGIONS (strong matches): USA 160, Canada 97, UAE 19, KSA 12, Qatar 5, Other 4
+SCORES: 10:5, 9:16, 8:6, 7:29, 6:92, 5:78, 4:71
 
 TOP 15 (score | title | workplace | company | location)
+10 | Service Assurance Manager | Onsite | Vodafone | Doha, Doha, Qatar
 10 | Director Customer Operations | Onsite | Ericsson | Toronto, Ontario, C…
-10 | Bilingual Senior Customer Success Manag… | Onsite | Telus | Montréal, QC, Canada
 10 | Cloud Operations Team Lead - AWS | Onsite | Kyndryl | Toronto, Ontario, C…
+10 | Bilingual Senior Customer Success Manag… | Onsite | Telus | Montréal, QC, Canada
 10 | Customer Operations Manager | Onsite | Nokia | Kanata, Ontario, Ca…
-10 | Customer Success Executive | Onsite | Telus | Toronto, ON, Canada
+9 | Program Manager III, Enterprise Infrast… | Onsite | Google | Atlanta, GA, USA
+9 | Infrastructure Technical Program Manage… | Onsite | Amazon Web Services… | Seattle, WA, USA | …
+9 | Fixed Network Solution Director – Middl… | Onsite | ZTE Corporation | Dubai, United Arab …
 9 | Data Center Operations Manager, Hardwar… | Onsite | Google | Council Bluffs, IA,…
 9 | 5G Wireless Delivery Project Manager | Hybrid | Verizon | Salt Lake City, UT,…
-9 | Technical Program Manager II, Data Cent… | Hybrid | Google | Addison, TX, USA
+9 | Data Center Program Manager | Onsite | Microsoft | San Antonio, TX, USA
+9 | Technical Program Manager II, Data Cent… | Hybrid | Google | Reston, VA, USA
 9 | Dedicated Operations Technical Account … | Remote | Red Hat | WV, USA | West Virg…
+9 | Security Technical Account Manager - Pr… | Remote | Red Hat | Boston, MA, USA
 9 | Service Delivery Director | Onsite | Ericsson | Bellevue, WA, USA
-9 | Technical Program Manager I, Data Cente… | Onsite | Google | Atlanta, GA, USA
-9 | Project Manager 3, Network & Security | Onsite | Comcast | Philadelphia, PA, U…
-9 | Service Delivery Manager, Technical Ser… | Onsite | Cisco | San Jose, CA, USA
-9 | Data Center Build Program Manager | Onsite | Microsoft | Quincy, WA, USA
-9 | Technical Solutions Development Manager… | Onsite | Google | Waterloo, ON, Canada
 
 LOWEST 8 STRONG MATCHES
-4 | Head of Workforce Solutions Service Del… | Onsite | Intuit | Unverified
-4 | Manager, Global IT Service Delivery | Onsite | MGS Mfg. Group | Unverified
-4 | Senior Manager, Service Reliability and… | Onsite | Delta Defense LLC | Unverified
-4 | Customer Success Manager | Onsite | CMC Recruiting | Unverified
-4 | Customer Success Manager | Onsite | Smartly | Unverified
-4 | Customer Success Manager | Onsite | Cato Networks | Unverified
-4 | Customer Success Manager, Specialized A… | Onsite | Edmentum | Unverified
-4 | Director, Customer Success | Remote | Aline | No match in text
+4 | Program Director - 1DOT Digital Services | Onsite | Peraton | Verified
+4 | Director, Digital Transformation & Deli… | Hybrid | Merck | Verified
+4 | Information Technology Service Delivery… | Onsite | Astreya | Unverified
+4 | Service Delivery Director | Onsite | AVASO Technology So… | Unverified
+4 | Division Director of IT Service Operati… | Onsite | Gwinnett County Gov… | Unverified
+4 | Technical Program Manager, Network | Onsite | Cape | Unverified
+4 | Program Manager, Digital Customer Succe… | Remote | CrowdStrike | No match in text
+4 | IT Service Delivery Manager | Onsite | Seattle Children's | Unverified
 
 TOP 10 MAYBE (score | title | workplace | company | why)
+9 | Logistics Operations Manager, Google Cl… | Onsite | Google | exclude word 'logistics' but title has a tech word
+7 | Project Manager – Security & Telecom Sy… | Onsite | AlphaStone Contract… | exclude word 'sales' but title has a tech word
+7 | Program Manager, Learning Enablement & … | Onsite | Ciena | score 3 below 4
+7 | Sr Technical Project Manager (Unit 42 C… | Onsite | Palo Alto Networks | score 3 below 4
 7 | Operations Team Leader | Onsite | TELUS Digital | score 3 below 4
 7 | Junior SDM (Jr. Service Delivery Manage… | Remote | Matrix Infologics I… | exclude word 'junior' but title has a tech word
-7 | Project Manager II | Onsite | TELUS | score 3 below 4
-7 | Bilingual Senior Program Manager - Nurs… | Onsite | TELUS | score 3 below 4
-7 | Sr Engagement Manager, Public Sector Pr… | Remote | Amazon Web Services | score 3 below 4
-7 | Bilingual Senior Project Manager | Onsite | TELUS | score 3 below 4
-6 | Sr. Manager, Compliance & Ethics Progra… | Onsite | T-Mobile | score 3 below 4
-6 | Director, Project Delivery & Management… | Onsite | Oracle | score 3 below 4
-6 | Wireless Store Manager | Onsite | The Mobile Shop | exclude word 'store' but title has a tech word
-6 | Managing Director, Managed Services Rea… | Onsite | Baker Tilly Canada | exclude word 'real estate' but title has a tech word
+7 | Project Manager II | Remote | Telus | score 3 below 4
+7 | WaveLogic Modem Program Manager | Onsite | Ciena | score 3 below 4
+7 | Program Manager -Professional Services … | Onsite | Fortinet, Inc | score 3 below 4
+7 | Program Manager, Hardware R&D | Onsite | Nokia | score 3 below 4
 
 FOCUS COMPANIES (Red Hat): 27 jobs found, every one is listed in results/focus_latest.csv
 MAYBE list | Senior Principal Machine Learning Engineer, … | Red Hat | Boston, MA, USA | FOCUS Red Hat: engineer/specialist titl…
 MAYBE list | Project Manager- Technical, Active Top Secre… | Red Hat | MD, USA | FOCUS Red Hat: score 3 below 4
 MAYBE list | Senior Specialist Solution Architect, Applic… | Red Hat | VA, USA | FOCUS Red Hat: missing role keyword
-MAYBE list | Project Manager- Technical, Active Top Secre… | Red Hat | District of Columbia,… | FOCUS Red Hat: score 3 below 4
-MAYBE list | Project Manager- Technical, Active Top Secre… | Red Hat | Maryland, USA | FOCUS Red Hat: score 3 below 4
+MAYBE list | Sr Specialist Solution Architect - Lightwell | Red Hat | NC, USA | FOCUS Red Hat: missing role keyword
 MAYBE list | Learning Experience Specialist | Red Hat | Raleigh, NC, USA | FOCUS Red Hat: missing role keyword
 MAYBE list | Consultant, Ansible | Red Hat | CA, USA | FOCUS Red Hat: missing role keyword
 MAYBE list | Strategic Accounts Manager | Red Hat | NC, USA | FOCUS Red Hat: score 2 below 4
-MAYBE list | Strategic Accounts Manager 3 | Red Hat | MD, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Specialist Adoption Architect | Red Hat | Chicago, IL, USA | FOCUS Red Hat: missing role keyword
+MAYBE list | Strategic Accounts Manager 3 | Red Hat | MD, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Lead Comcast Account Manger | Red Hat | PA, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Senior Engineering Partner Manager | Red Hat | Remote, USA | FOCUS Red Hat: score 2 below 4
 MAYBE list | Consulting Services Account Specialist 3 | Red Hat | NY, USA | FOCUS Red Hat: no seniority word in tit…
 MAYBE list | Director, Sales_Regional | Red Hat | MA, USA | FOCUS Red Hat: score 2 below 4
-MAYBE list | Consulting Services Account Specialist 3 | Red Hat | Virginia, USA | FOCUS Red Hat: no seniority word in tit…
 MAYBE list | Consulting Services Account Specialist 3 | Red Hat | New York, USA | FOCUS Red Hat: no seniority word in tit…
+MAYBE list | Consulting Services Account Specialist 3 | Red Hat | Virginia, USA | FOCUS Red Hat: no seniority word in tit…
 STRONG MATCH list | Dedicated Operations Technical Account Manag… | Red Hat | WV, USA | 
+STRONG MATCH list | Security Technical Account Manager - Project… | Red Hat | Boston, MA, USA | 
 STRONG MATCH list | Dedicated Operations Technical Account Manag… | Red Hat | West Virginia, USA | 
 STRONG MATCH list | Security Technical Account Manager | Red Hat | MD, USA | 
 STRONG MATCH list | Senior Consultant, OpenShift Infrastructure,… | Red Hat | TX, USA | 
-STRONG MATCH list | Technical Account Manager - OpenShift | Red Hat | Missouri, USA | 
-STRONG MATCH list | Technical Account Manager - OpenShift | Red Hat | Minnesota, USA | 
+STRONG MATCH list | Security Technical Account Manager | Red Hat | Maryland, USA | 
 dropped | OpenShift Sales Specialist | Red Hat | CA, USA | focus company, but dropped on purpose: …
-dropped | Sales Account Executive | Red Hat | AZ, USA | focus company, but dropped on purpose: …
+dropped | Sales Specialist (SSP) – Red Hat Lightwell | Red Hat | NC, USA | focus company, but dropped on purpose: …
 dropped | Strategic Account Executive | Red Hat | TX, USA | focus company, but dropped on purpose: …
+dropped | Sales Account Executive | Red Hat | AZ, USA | focus company, but dropped on purpose: …
 dropped | Enterprise Account Executive | Red Hat | TX, USA | focus company, but dropped on purpose: …
 dropped | Sales Account Manager 3 | Red Hat | CT, USA | focus company, but dropped on purpose: …
 
 DROPPED SAMPLES (to check nothing good is lost)
-- missing role: 338 total; examples:
-    Management Trainee | Onsite | Enterprise Mobility | missing role keyword
-    Technical Professional - MPD | Onsite | Halliburton | missing role keyword
-    Electrical Inspector | Onsite | AECOM | missing role keyword
-    Quality Assurance & Compliance, Supervi… | Onsite | SPIMACO | missing role keyword
-    Sr Wireless Product Analyst | Onsite | Rogers Communicatio… | missing role keyword
-    HR Consultant | Onsite | iGaming Ontario | missing role keyword
-- seniority: 95 total; examples:
-    LPN- Glenn Minnetonka- ON PM & NOC | Onsite | Great Lakes Managem… | no seniority word i…
-    Finance Officer - Accounts Receivables | Onsite | Etihad Airways | no seniority word i…
-    Chef, Services Infrastructure et Opérat… | Onsite | Intersand | no seniority word i…
-    Animal Care Attendant - temporary contr… | Onsite | PEI Humane Society | no seniority word i…
-    Operations Supervisor – BTL & In-Store … | Onsite | Tad Network Adverti… | no seniority word i…
-    Incident Coordinator (PM) | Remote | Koniag Cyber Soluti… | no seniority word i…
-- engineer/specialist: 20 total; examples:
-    Cloud Infrastructure Services - Senior … | Hybrid | UST | engineer/specialist…
-    Senior Networking Specialist - Network … | Remote | GBM | engineer/specialist…
-    Senior Site Reliability Engineer (AWS D… | Onsite | DICETEK LLC | engineer/specialist…
-    Lead Electrical QC Engineer | Onsite | SEP System House Fa… | engineer/specialist…
-    Senior Managing Consultant, Services Bu… | Onsite | Mastercard | engineer/specialist…
-    SR Specialist Sales Event Lead | Onsite | AT&T | engineer/specialist…
-- exclude word: 285 total; examples:
-    Director of Food and Beverage Operation… | Onsite | Levy | exclude word: food
-    Snr People Experience (HR) Manager | Onsite | Pfizer | exclude word: hr
-    Senior Multi-Unit Restaurant Operations… | Onsite | SSP Group | exclude word: resta…
-    Sales Manager – Foundational Data Servi… | Onsite | CNTXT AI | exclude word: sales
-    Assistant Store Manager | Onsite | AT&T | exclude word: store
-    Operations & Sales Manager | Onsite | SRACO COMPANY | exclude word: sales
-- score 0: 579 total; examples:
-    Value Stream Fulfillment Leader | Remote | GE Vernova | score 0: no role or…
-    Senior Manager, Account Management (Can… | Onsite | Rippling | score 0: no role or…
-    BESS Service Manager | Remote | Nextpower | score 0: no role or…
-    Supplier Assurance Manager - Hybrid | Remote | Raytheon | score 0: no role or…
-    ATL Station Manager - Cargo | Onsite | Swissport | score 0: no role or…
-    Building Services & Laundry Sr. Manager | Onsite | Y-12 National Secur… | score 0: no role or…
+- missing role: 364 total; examples:
+    Chef(fe) d’équipe - Support TI | Onsite | Richter | missing role keyword
+    Consultant - Pediatrics | Onsite | NMC | missing role keyword
+    Assistant Purchase & HSE Engineer- Civil | Onsite | EPS Electric Power … | missing role keyword
+    HOSTESS | Onsite | Hot n cool | missing role keyword
+    Traffic Specialist (Construction) | Onsite | PACT - Pearson Acce… | missing role keyword
+    Resident Engineer | Onsite | Trend Micro Inc. | missing role keyword
+- seniority: 129 total; examples:
+    Operations Supervisor - Well Services | Onsite | Weatherford | no seniority word i…
+    Chef, Cheffe de service - Support techn… | Onsite | Santé Québec Centre… | no seniority word i…
+    Associate Network Engineer | Remote | HCA Healthcare | no seniority word i…
+    Global Payments Solutions Technology Pr… | Onsite | HSBC | no seniority word i…
+    Network Operations Center (NOC) Analyst | Remote | DAS Health | no seniority word i…
+    Customer Service Supervisor | Onsite | UDrive Rent a Car | no seniority word i…
+- engineer/specialist: 26 total; examples:
+    Lead Digitalization Engineer | Onsite | Worley | engineer/specialist…
+    Service Delivery Senior Engineer - Clou… | Onsite | MEEZA QSTP | engineer/specialist…
+    Senior Network & Datacenter Infrastruct… | Onsite | Virtual Vision (V2) | engineer/specialist…
+    Reliability Architect/Pod Lead | Onsite | OpsGuru | engineer/specialist…
+    I&IT Lead Technology Specialist | Hybrid | Ministry of Public … | engineer/specialist…
+    Lead Engineer Civil/ Structural/ Archit… | Onsite | Bechtel Corporation | engineer/specialist…
+- exclude word: 326 total; examples:
+    Marketing and Launch Manager | Onsite | Fiza Waseem Cosmeti… | exclude word: marke…
+    DH-DIRECTOR SALES | Onsite | Deerhurst Resort | exclude word: sales
+    Head of Sales | Sports Technology | Onsite | Artemis Sportsverse | exclude word: sales
+    Retail Operations Manager | Onsite | Genius HRTech Dubai | exclude word: retail
+    Marketing & Events Manager | Onsite | Etihad Airways | exclude word: marke…
+    Sr. Manager, Event Operations & Food Se… | Onsite | CN Tower | exclude word: food
+- score 0: 617 total; examples:
+    Quality Assurance Manager | Onsite | LACO Technologies I… | score 0: no role or…
+    Arena & Stage Director | Onsite | ESL FACEIT GROUP Li… | score 0: no role or…
+    Enterprise AI Solutions Manager | Onsite | Gorgias | score 0: no role or…
+    Senior Customer Activation Manager, Par… | Onsite | Ramp | score 0: no role or…
+    Commercial Manager | Onsite | Air Products | score 0: no role or…
+    Guest Services Manager - Aramark Nexus,… | Onsite | Aramark | score 0: no role or…
