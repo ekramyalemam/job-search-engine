@@ -1,24 +1,18 @@
 ﻿Result,Reason,Score,Title,Company,Location,Workplace,Site,Date posted,Job link
-MAYBE list,FOCUS Red Hat: engineer/specialist title: engineer,6,"Senior Principal Machine Learning Engineer, Project Lightwell",Red Hat,"Boston, MA, USA",Remote,indeed,2026-12-16,https://www.indeed.com/viewjob?jk=525285a55e9971b9
+MAYBE list,FOCUS Red Hat: score 2 below 4,5,Strategic Accounts Manager,Red Hat,"HI, USA",Remote,indeed,2026-12-22,https://www.indeed.com/viewjob?jk=58f22cb9ed950170
 MAYBE list,FOCUS Red Hat: missing role keyword,5,Sr Specialist Solution Architect - Lightwell,Red Hat,"NC, USA",Remote,indeed,2026-12-18,https://www.indeed.com/viewjob?jk=f00736f699ff727a
 MAYBE list,FOCUS Red Hat: score 2 below 4,5,Strategic Accounts Manager,Red Hat,"NC, USA",Remote,indeed,2026-12-16,https://www.indeed.com/viewjob?jk=43d9e7b474cb87af
 MAYBE list,FOCUS Red Hat: missing role keyword,5,Specialist Adoption Architect,Red Hat,"Chicago, IL, USA",Remote,indeed,2026-12-16,https://www.indeed.com/viewjob?jk=30cd2ff9ee6f9012
-MAYBE list,FOCUS Red Hat: score 2 below 4,5,Strategic Accounts Manager 3,Red Hat,"MD, USA",Remote,indeed,2026-12-16,https://www.indeed.com/viewjob?jk=3675a06c4a6e405e
 MAYBE list,FOCUS Red Hat: score 2 below 4,5,Lead Comcast Account Manger,Red Hat,"PA, USA",Remote,indeed,2026-12-11,https://www.indeed.com/viewjob?jk=4a106e20fc8f660c
 MAYBE list,FOCUS Red Hat: score 2 below 4,5,Senior Engineering Partner Manager,Red Hat,"Remote, USA",Remote,indeed,2026-12-10,https://www.indeed.com/viewjob?jk=51786c27222357aa
 MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"NY, USA",Remote,indeed,2026-12-10,https://www.indeed.com/viewjob?jk=2c2b869eb2e597a8
-MAYBE list,FOCUS Red Hat: missing role keyword,5,Specialist Adoption Architect,Red Hat,"Chicago, IL, USA",Remote,linkedin,2026-12-16,https://www.linkedin.com/jobs/view/4502111610
-MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"New York, USA",Onsite,linkedin,2026-12-09,https://www.linkedin.com/jobs/view/4499633054
-MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"Massachusetts, USA",Remote,linkedin,2026-12-09,https://www.linkedin.com/jobs/view/4499616560
-MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"Virginia, USA",Remote,linkedin,2026-12-09,https://www.linkedin.com/jobs/view/4499612859
+MAYBE list,FOCUS Red Hat: no seniority word in title,5,Consulting Services Account Specialist 3,Red Hat,"Virginia, USA",Onsite,linkedin,2026-12-09,https://www.linkedin.com/jobs/view/4499612859
 STRONG MATCH list,,9,"Dedicated Operations Technical Account Manager, OpenShift - Top Secret Clearance Required",Red Hat,"WV, USA",Remote,indeed,2026-12-16,https://www.indeed.com/viewjob?jk=4cd45d1be60f025c
-STRONG MATCH list,,9,Security Technical Account Manager - Project Lightwell,Red Hat,"Boston, MA, USA",Onsite,linkedin,2026-12-16,https://www.linkedin.com/jobs/view/4502154497
 STRONG MATCH list,,9,"Dedicated Operations Technical Account Manager, OpenShift - Top Secret Clearance Required",Red Hat,"West Virginia, USA",Remote,linkedin,2026-12-16,https://www.linkedin.com/jobs/view/4502106736
 dropped,"focus company, but dropped on purpose: sales",8,OpenShift Sales Specialist,Red Hat,"CA, USA",Remote,indeed,2026-12-16,https://www.indeed.com/viewjob?jk=d051914863d50fcd
+dropped,"focus company, but dropped on purpose: account executive",5,Corporate Account Executive,Red Hat,"GA, USA",Remote,indeed,2026-12-23,https://www.indeed.com/viewjob?jk=3c6ff778fe5fa0fd
+dropped,"focus company, but dropped on purpose: sales",5,AI Sales Specialist - Telco & Cable,Red Hat,"Atlanta, GA, USA",Remote,indeed,2026-12-22,https://www.indeed.com/viewjob?jk=f08397a393d976cd
 dropped,"focus company, but dropped on purpose: data scientist",5,"Senior Data Scientist, Go-To-Market Strategy & Transformation",Red Hat,"Atlanta, GA, USA",Remote,indeed,2026-12-22,https://www.indeed.com/viewjob?jk=9bc1d4c4bd14f19b
-dropped,"focus company, but dropped on purpose: sales",5,Senior Sales Enablement Manager,Red Hat,"NC, USA",Remote,indeed,2026-12-21,https://www.indeed.com/viewjob?jk=0cf30b2dab45add0
 dropped,"focus company, but dropped on purpose: account executive",5,Enterprise Account Executive,Red Hat,"TX, USA",Remote,indeed,2026-12-19,https://www.indeed.com/viewjob?jk=94de87637be0b6be
-dropped,"focus company, but dropped on purpose: sales",5,Sales Specialist (SSP) – Red Hat Lightwell,Red Hat,"NC, USA",Remote,indeed,2026-12-18,https://www.indeed.com/viewjob?jk=3824351be39dda46
 dropped,"focus company, but dropped on purpose: sales",5,Sales Account Executive,Red Hat,"AZ, USA",Remote,indeed,2026-12-17,https://www.indeed.com/viewjob?jk=a37a6eb4ff5a27ba
 dropped,"focus company, but dropped on purpose: account executive",5,Strategic Account Executive,Red Hat,"TX, USA",Remote,indeed,2026-12-17,https://www.indeed.com/viewjob?jk=6142d220410163ef
-dropped,"focus company, but dropped on purpose: account executive",5,Enterprise Account Executive,Red Hat,"TX, USA",Remote,indeed,2026-12-17,https://www.indeed.com/viewjob?jk=6d16770704f2bfd6
